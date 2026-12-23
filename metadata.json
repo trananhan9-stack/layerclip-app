@@ -1,0 +1,6 @@
+{
+  "name": "LayerClip Studio",
+  "description": "Studio dựng video hoạt hình ngắn tách lớp tự động bằng AI: cung cấp nhân vật và bối cảnh, AI tự đạo diễn góc máy, hoạt ảnh, kỹ xảo và lồng tiếng trên từng lớp riêng biệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
